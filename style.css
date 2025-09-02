@@ -1,0 +1,107 @@
+/* General Styles */
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  margin: 0;
+
+  padding: 0;
+
+  background: #f4f4f9;
+
+  color: #333;
+
+}
+
+/* Header & Footer */
+
+header, footer {
+
+  background: #2c3e50;
+
+  color: #fff;
+
+  text-align: center;
+
+  padding: 20px;
+
+}
+
+/* Profile Picture */
+
+header img {
+
+  width: 150px;
+
+  height: 150px;
+
+  border-radius: 50%;
+
+  margin-top: 15px;
+
+  border: 3px solid #fff;
+
+}
+
+/* Sections */
+
+section {
+
+  padding: 30px;
+
+  max-width: 800px;
+
+  margin: auto;
+
+}
+
+h2 {
+
+  color: #2c3e50;
+
+  border-bottom: 2px solid #3498db;
+
+  display: inline-block;
+
+  padding-bottom: 5px;
+
+}
+
+/* Lists */
+
+ul {
+
+  list-style-type: square;
+
+  padding-left: 20px;
+
+}
+
+a {
+
+  color: #3498db;
+
+  text-decoration: none;
+
+}
+
+a:hover {
+
+  text-decoration: underline;
+
+}
+.download-btn button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.download-btn button:hover {
+  background-color: #0056b3;
+}
